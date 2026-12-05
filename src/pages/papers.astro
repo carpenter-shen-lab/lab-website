@@ -146,8 +146,11 @@ function isLabAuthor(author: string, labAuthors: string[]): boolean {
     letter-spacing: 0.06em;
     text-transform: uppercase;
     color: var(--purdue-aged);
-    border-bottom: 1px solid transparent;
-    transition: border-color 0.18s ease;
+    border-bottom: 1px solid var(--border-strong);
+    transition: border-color 0.18s ease, color 0.18s ease;
   }
-  .paper-links a:hover { border-color: var(--purdue-aged); }
+  .paper-links a:hover {
+    color: var(--text-primary);
+    border-color: var(--text-primary);
+  }
 </style>

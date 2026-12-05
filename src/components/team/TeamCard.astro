@@ -22,7 +22,7 @@ const titleSize = isLead ? '0.95rem' : '0.9rem';
   <div class="pb-6">
     <img
       src={member.photoSrc}
-      alt={member.name}
+      alt={`Portrait of ${member.name}`}
       class={`${photoClass} rounded-full mx-auto mb-5 object-cover`}
       style={`border: 3px solid ${accent};`}
     />
@@ -30,7 +30,7 @@ const titleSize = isLead ? '0.95rem' : '0.9rem';
     <h3 class={`${nameClass} font-semibold mb-2`} style="color: var(--text-heading);">{member.name}</h3>
 
     <span class="inline-block text-sm font-semibold font-mono px-4 py-1.5 rounded-full mt-1 mb-2"
-          style={`background: color-mix(in srgb, ${accent} 12%, transparent); color: ${accent};`}>
+          style={`background: var(--bg-card); border: 1px solid var(--border-strong); color: ${accent};`}>
       {member.roleLabel}
     </span>
 
@@ -45,5 +45,5 @@ const titleSize = isLead ? '0.95rem' : '0.9rem';
     </p>
   </div>
 
-  <SocialLinks links={member.links} />
+  <SocialLinks links={member.links} memberName={member.name} />
 </div>

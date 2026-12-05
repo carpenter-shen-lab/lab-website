@@ -68,7 +68,15 @@ function formatDate(date: Date): string {
                   {post.data.linkedin.map((li, i) => (
                     <>
                       {i > 0 && <span aria-hidden="true"> | </span>}
-                      <a href={li.url} target="_blank" rel="noopener noreferrer" class="linkedin-link">{li.name}</a>
+                      <a
+                        href={li.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="linkedin-link"
+                        aria-label={li.name.includes(' ') ? li.name : `LinkedIn post by ${li.name}`}
+                      >
+                        {li.name}
+                      </a>
                     </>
                   ))}
                 </p>
@@ -85,7 +93,8 @@ function formatDate(date: Date): string {
 <style is:global>
   .prose-news { line-height: 1.7; }
   .prose-news p { margin: 0 0 1rem 0; }
-  .prose-news h2 {
+  .prose-news h2,
+  .prose-news h3 {
     font-size: 1.35rem;
     font-weight: 700;
     color: var(--text-heading);
@@ -100,7 +109,10 @@ function formatDate(date: Date): string {
     color: var(--text-link);
     font-weight: 600;
     border-bottom: 1px solid var(--purdue-gold);
-    transition: border-color 0.18s ease;
+    transition: border-color 0.18s ease, color 0.18s ease;
   }
-  .linkedin-link:hover { border-color: var(--purdue-aged); }
+  .linkedin-link:hover {
+    color: var(--text-primary);
+    border-color: var(--text-primary);
+  }
 </style>

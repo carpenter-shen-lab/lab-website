@@ -13,12 +13,18 @@ export type { SocialLinkSet };
 
 interface Props {
   links?: SocialLinkSet;
+  memberName?: string;
 }
 
-const { links = {} } = Astro.props;
+const { links = {}, memberName } = Astro.props;
 
 // Render order comes from the shared SOCIAL_LINKS source of truth.
 const present = SOCIAL_LINKS.filter(({ key }) => links[key]);
+
+function linkAriaLabel(key: string, label: string): string {
+  if (!memberName) return `${label} profile`;
+  return key === 'cv' ? `${memberName}'s CV` : `${memberName} on ${label}`;
+}
 ---
 
 {present.length > 0 && (
@@ -28,7 +34,7 @@ const present = SOCIAL_LINKS.filter(({ key }) => links[key]);
         href={links[key]}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label={`${label} profile`}
+        aria-label={linkAriaLabel(key, label)}
         title={label}
         class="social-link"
       >

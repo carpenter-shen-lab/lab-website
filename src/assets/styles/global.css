@@ -156,7 +156,14 @@
   }
 
   a:hover {
-    color: var(--purdue-rush);
+    color: var(--text-primary);
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 2px solid var(--text-primary);
+    outline-offset: 3px;
   }
 
   ::selection {

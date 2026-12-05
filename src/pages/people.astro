@@ -29,6 +29,7 @@ const { leads, members } = await getTeamGrouped();
         </div>
 
         <!-- PI Cards — span the same width as the member grid below -->
+        <h2 class="sr-only">Principal Investigators</h2>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-[88rem] mx-auto">
           {leads.map(member => <TeamCard member={member} variant="lead" />)}
         </div>
@@ -38,6 +39,7 @@ const { leads, members } = await getTeamGrouped();
     <!-- Remaining team members follow the PI cards in normal document flow. -->
     <div class="pt-6 pb-16">
       <div class="content-frame">
+        <h2 class="sr-only">Lab Members</h2>
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 max-w-[88rem] mx-auto">
           {members.map(member => <TeamCard member={member} variant="member" />)}
         </div>
