@@ -3,7 +3,7 @@ title: "CellProfiler 4: improvements in speed, utility and usability"
 authors: ["Stirling DR", "Swain-Bowden MJ", "Lucas AM", "Carpenter AE", "Cimini BA", "Goodman A"]
 journal: "BMC Bioinformatics"
 year: 2021
-doi: "10.1093/bioinformatics/btab634"
+doi: "10.1186/s12859-021-04344-9"
 pmid: "34507520"
 pdf: "https://carpenter-singh-lab.broadinstitute.org/files/anne/files/153_Stirling_BMCBioinf_2021.pdf"
 github: "https://github.com/carpenterlab/2021_Stirling_BMCBioInformatics"

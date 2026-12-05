@@ -1,6 +1,6 @@
 ---
 title: "A field guide to cultivating computational biology"
-authors: ["Way GP", "Greene CS", "Carninci P", "Carvalho BS", "de Hoon M", "Finley SD", "Gosline SJC", "Lȇ Cao K-A", "Lee JSH", "Marchionni L", "Robine N", "Sindi SS", "Theis FJ", "Yang JYH", "Carpenter AE", "Fertig", "EJ"]
+authors: ["Way GP", "Greene CS", "Carninci P", "Carvalho BS", "de Hoon M", "Finley SD", "Gosline SJC", "Lȇ Cao K-A", "Lee JSH", "Marchionni L", "Robine N", "Sindi SS", "Theis FJ", "Yang JYH", "Carpenter AE", "Fertig EJ"]
 journal: "PLoS Biology"
 year: 2021
 doi: "10.1371/journal.pbio.3001419"

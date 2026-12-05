@@ -7,6 +7,6 @@ pdf: "https://carpenter-singh-lab.broadinstitute.org/files/anne/files/21-JonesMI
 type: "research"
 highlight: false
 labAuthors: ["Carpenter AE"]
-meta: "Metaxas DN, Whitaker RT, Rittcher J, Sebastian T (Eds). Copenhagen, Denmark, October 5, pp 65–72. PMID: None (Research article)"
+meta: "Metaxas DN, Whitaker RT, Rittcher J, Sebastian T (Eds). Copenhagen, Denmark, October 5, pp 65–72. (Research article)"
 number: 21
 ---

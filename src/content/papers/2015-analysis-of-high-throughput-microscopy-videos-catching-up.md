@@ -1,5 +1,5 @@
 ---
-title: "Analysis of High-throughput Microscopy Videos: Catching Up with Cell Dynamics. Paper presented at"
+title: "Analysis of High-throughput Microscopy Videos: Catching Up with Cell Dynamics"
 authors: ["Arbelle A", "Drayman N", "Bray MA", "Alon U", "Carpenter AE", "Raviv-Riklin T"]
 journal: "MICCAI 2015"
 year: 2015

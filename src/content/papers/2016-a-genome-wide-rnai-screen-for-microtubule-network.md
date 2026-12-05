@@ -1,6 +1,6 @@
 ---
 title: "A Genome-wide RNAi screen for microtubule network formation and lysosome motility regulation in Drosophila S2 cells"
-authors: ["Jolly AL", "Luan CH", "Dusel BE", "Dunne SF", "Winding MJ", "Dixit VJ", "Robins C", "Saluk JL", "Logan DJ", "Carpenter AE", "Sharma M", "Dean D", "Cohen", "AR", "Gelfand VI"]
+authors: ["Jolly AL", "Luan CH", "Dusel BE", "Dunne SF", "Winding MJ", "Dixit VJ", "Robins C", "Saluk JL", "Logan DJ", "Carpenter AE", "Sharma M", "Dean D", "Cohen AR", "Gelfand VI"]
 journal: "Cell Reports"
 year: 2016
 doi: "10.1016/j.celrep.2015.12.051"

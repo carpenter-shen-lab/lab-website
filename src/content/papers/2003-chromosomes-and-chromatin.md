@@ -8,6 +8,6 @@ pdf: "https://carpenter-singh-lab.broadinstitute.org/files/anne/files/7-Carpente
 type: "review"
 highlight: false
 labAuthors: ["Nye AC (= Carpenter AE)"]
-meta: "vol. 1:766-773. London: Nature Publishing Group. PMID: None (Review)"
+meta: "vol. 1:766-773. London: Nature Publishing Group. (Review)"
 number: 7
 ---

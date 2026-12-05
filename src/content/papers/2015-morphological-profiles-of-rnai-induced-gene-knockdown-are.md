@@ -9,6 +9,6 @@ pdf: "https://carpenter-singh-lab.broadinstitute.org/files/anne/files/86-Singh_P
 type: "research"
 highlight: false
 labAuthors: ["Carpenter AE"]
-meta: "10(7): e0131370. PMID: 26197079. PMCID: PMCID4511418. (Research article)"
+meta: "10(7): e0131370. PMID: 26197079. PMCID: PMC4511418. (Research article)"
 number: 86
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Symmetry-Based Mitosis Detection in Time-Lapse Micoscopy. Paper presented at"
+title: "Symmetry-Based Mitosis Detection in Time-Lapse Microscopy"
 authors: ["Gilad T", "Bray M-A", "Carpenter AE", "Riklin Raviv T"]
 journal: "ISBI 2015"
 year: 2015
