@@ -5,23 +5,31 @@ const applicationUrl = 'https://forms.cloud.microsoft/r/FjTytQEb1C';
 ---
 
 <PageLayout
-  title="Postdoctoral position: machine learning for drug discovery | Carpenter-Shen Lab"
-  description="Join the Carpenter-Shen Lab at Purdue University as a postdoctoral researcher developing machine learning methods for image-based drug discovery."
+  title="Join the Carpenter–Shen Lab | Carpenter-Shen Lab"
+  description="Join the Carpenter-Shen Lab at Purdue University for computational research developing machine learning methods for biological imaging and drug discovery."
 >
   <article class="recruiting">
     <header class="position-header content-frame">
       <span class="section-label">Recruiting</span>
-      <h1>Postdoctoral position: machine learning for drug discovery</h1>
-      <p class="location">Carpenter-Shen Lab, Purdue University, West Lafayette, Indiana</p>
+      <h1>Join the Carpenter–Shen Lab</h1>
+      <p class="location">Computational research at Purdue University, West Lafayette, Indiana</p>
       <div class="section-divider mt-7 w-24 mx-auto"></div>
-      <a class="apply-button mt-7" href={applicationUrl}>Apply Online <span aria-hidden="true">↗</span></a>
     </header>
 
     <div class="position-body content-frame">
+      <div class="welcome-block">
+        <p class="welcome">
+          Welcome! Thank you for your interest in joining the Carpenter–Shen lab at Purdue University in Indiana. All positions require a primarily computational background (see the Apply now button for collaborating biology experimental laboratories you might like). Current openings, what we ask for at each career stage, and how to apply are on the <a class="form-link" href={applicationUrl}>online form</a>. If you prefer Boston or the UK, or your background is experimental, the end of the form's introduction lists other labs you might like.
+        </p>
+        <div class="apply-wrap">
+          <a class="apply-button" href={applicationUrl}>Apply Online <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
       <div class="introduction">
         <p class="lead">Discover causes and cures for disease through research in the Carpenter–Shen laboratory!</p>
         <p>Want to devote your expertise in data science to accelerate the pace at which new medicines are found? Our lab develops and applies methods to extract quantitative information from high-throughput biological images.</p>
-        <p>We seek a postdoctoral researcher to join our efforts to glean insights from large collections of images. There is much more information present in microscopy images than is commonly perceived by eye. We harvest this information, developing novel methods to characterize cellular populations at single-cell resolution. This work has the potential to transform how both the targets and therapies for disease are identified.</p>
+        <p>We welcome computationally skilled researchers at several career stages to join our efforts to glean insights from large collections of images. There is much more information present in microscopy images than is commonly perceived by eye. We harvest this information, developing novel methods to characterize cellular populations at single-cell resolution. This work has the potential to transform how both the targets and therapies for disease are identified.</p>
       </div>
 
       <section aria-labelledby="projects-heading">
@@ -41,7 +49,7 @@ const applicationUrl = 'https://forms.cloud.microsoft/r/FjTytQEb1C';
       <section aria-labelledby="about-you-heading">
         <h2 id="about-you-heading">About you</h2>
         <ul>
-          <li>Ph.D. required in a computational field (Data Science, Computer Science, Computational Biology, Bioinformatics, Cheminformatics, or related) with data science experience in biomedical domains.</li>
+          <li>All positions require a primarily computational background, such as computer science, data science, computational biology, bioinformatics, cheminformatics, or a related field, ideally with experience on biomedical data.</li>
           <li>Expertise analyzing large-scale and/or high-dimensional biological data is highly desired.</li>
           <li>You have outstanding integrity, initiative, organizational &amp; collaborative ability, and communication skills.</li>
         </ul>
@@ -50,12 +58,7 @@ const applicationUrl = 'https://forms.cloud.microsoft/r/FjTytQEb1C';
       <section aria-labelledby="about-us-heading">
         <h2 id="about-us-heading">About us</h2>
         <p>Our mission is to make biological discoveries by developing advanced methods to quantify and mine the rich information in images. We work as a collaborative team making discoveries to influence patient treatment. Our lab offers a professional, conscientious environment passionate about driving scientific progress.</p>
-        <p>Our lab pioneered Cell Painting, a leading image-based profiling assay used worldwide to quantify biological processes. Our open-source CellProfiler software, cited in over 23,000 papers, has enabled discoveries leading to several clinical trials, including two successful in cancer so far. We also launched a major Cell Painting consortium with ten pharmaceutical companies to produce the largest public Cell Painting dataset. Through OASIS, we created the largest public dataset combining Cell Painting, transcriptomics, and proteomics for toxicity assessment. In VISTA, we aim to systematically and scalably uncover disease phenotypes and drugs that can reverse them for disease caused by coding variants.</p>
-      </section>
-
-      <section class="next-steps" aria-labelledby="next-steps-heading">
-        <h2 id="next-steps-heading">Next steps</h2>
-        <p>Please express interest by submitting your CV and a personalized cover letter to this <a class="form-link" href={applicationUrl}>online form</a>.</p>
+        <p>Our lab pioneered Cell Painting, a leading image-based profiling assay used worldwide to quantify biological processes. Our open-source CellProfiler software, cited in over 25,000 papers, has enabled discoveries leading to several clinical trials, including two successful in cancer so far. We also launched a major Cell Painting consortium with ten pharmaceutical companies to produce the largest public Cell Painting dataset. Through OASIS, we created the largest public dataset combining Cell Painting, transcriptomics, and proteomics for toxicity assessment. In VISTA, we aim to systematically and scalably uncover disease phenotypes and drugs that can reverse them for disease caused by coding variants.</p>
       </section>
     </div>
   </article>
@@ -69,7 +72,7 @@ const applicationUrl = 'https://forms.cloud.microsoft/r/FjTytQEb1C';
 
   .position-header {
     text-align: center;
-    margin-bottom: 4rem;
+    margin-bottom: 2.5rem;
   }
 
   h1 {
@@ -94,6 +97,23 @@ const applicationUrl = 'https://forms.cloud.microsoft/r/FjTytQEb1C';
     margin-inline: auto;
     line-height: 1.8;
     overflow-wrap: break-word;
+  }
+
+  .welcome-block {
+    margin-bottom: clamp(2.5rem, 5vw, 3.5rem);
+    padding-bottom: clamp(2rem, 4vw, 3rem);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .welcome {
+    font-size: clamp(1.05rem, 1.25vw, 1.15rem);
+    line-height: 1.75;
+    color: var(--text-primary);
+  }
+
+  .apply-wrap {
+    margin-top: 1.75rem;
+    text-align: center;
   }
 
   .lead {
@@ -135,17 +155,6 @@ const applicationUrl = 'https://forms.cloud.microsoft/r/FjTytQEb1C';
     color: var(--purdue-aged);
   }
 
-  .next-steps {
-    padding: clamp(1.5rem, 4vw, 2.5rem);
-    background: var(--bg-page-alt);
-    border-top: 2px solid var(--purdue-gold);
-  }
-
-  .next-steps p {
-    font-size: clamp(1.05rem, 1.25vw, 1.2rem);
-    line-height: 1.6;
-  }
-
   .apply-button {
     display: inline-flex;
     align-items: center;
@@ -165,7 +174,15 @@ const applicationUrl = 'https://forms.cloud.microsoft/r/FjTytQEb1C';
     color: var(--text-on-accent);
   }
 
+  @media (max-width: 640px) {
+    .apply-button {
+      width: 100%;
+    }
+  }
+
   .form-link {
+    color: var(--text-link);
+    font-weight: 600;
     text-decoration: underline;
     text-underline-offset: 0.2em;
   }
