@@ -41,10 +41,12 @@ export const SITE = {
     // TODO: add the org LinkedIn company page + any lab X/Bluesky handle.
   ],
 
-  // Per-PI profile URLs for JSON-LD Person.sameAs (mirrors the team .md links).
-  // (No Purdue departmental faculty pages exist yet; add them here when live.)
+  // Per-PI profile URLs for JSON-LD Person.sameAs (mirrors the team .md links
+  // plus official Purdue departmental faculty pages).
   people: {
     anneCarpenter: [
+      'https://www.bio.purdue.edu/People/profile/annec.html',
+      'https://www.cs.purdue.edu/people/faculty/annec.html',
       'https://www.linkedin.com/in/annecarpenter1/',
       'https://github.com/AnneCarpenter',
       'https://x.com/DrAnneCarpenter',
@@ -52,6 +54,7 @@ export const SITE = {
       'https://scholar.google.com/citations?user=pj6Bz0gAAAAJ&hl=en',
     ],
     runxiShen: [
+      'https://www.bio.purdue.edu/People/profile/shenrx.html',
       'https://runxi-shen.github.io/homepage/',
       'https://www.linkedin.com/in/runxi-shen/',
       'https://github.com/runxi-shen',

@@ -9,6 +9,9 @@
 
 ## People
 - [People](https://carpentershenlab.org/people/): Principal investigators and lab members.
+- [Anne E. Carpenter (Purdue Biological Sciences)](https://www.bio.purdue.edu/People/profile/annec.html)
+- [Anne E. Carpenter (Purdue Computer Science)](https://www.cs.purdue.edu/people/faculty/annec.html)
+- [Runxi Shen (Purdue Biological Sciences)](https://www.bio.purdue.edu/People/profile/shenrx.html)
 
 ## Publications
 - [Papers](https://carpentershenlab.org/papers/): Peer-reviewed publications and preprints.
