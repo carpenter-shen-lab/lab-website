@@ -1,6 +1,6 @@
 ---
 title: "Imagining the future of bioimage analysis"
-authors: ["Meijering E", "Carpenter AE", "Peng H", "Hamprecht F", "Olivo-Marin", "JC"]
+authors: ["Meijering E", "Carpenter AE", "Peng H", "Hamprecht F", "Olivo-Marin JC"]
 journal: "Nature Biotechnology"
 year: 2016
 doi: "10.1038/nbt.3722"

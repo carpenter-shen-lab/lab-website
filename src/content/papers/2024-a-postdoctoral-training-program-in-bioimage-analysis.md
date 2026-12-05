@@ -1,6 +1,6 @@
 ---
 title: "A postdoctoral training program in bioimage analysis"
-authors: ["Cimini", "BA", "Tromans-Coia C", "Stirling", "DR", "Sivagurunathan S", "Senft RA", "Ryder PV", "Miglietta E", "Llanos P", "Jamali N", "Diaz-Rohrer B", "Dasgupta S", "Cruz M", "Weisbart E", "Carpenter AE"]
+authors: ["Cimini BA", "Tromans-Coia C", "Stirling DR", "Sivagurunathan S", "Senft RA", "Ryder PV", "Miglietta E", "Llanos P", "Jamali N", "Diaz-Rohrer B", "Dasgupta S", "Cruz M", "Weisbart E", "Carpenter AE"]
 journal: "Molecular Biology of the Cell"
 year: 2024
 doi: "10.1091/mbc.E24-05-0214"

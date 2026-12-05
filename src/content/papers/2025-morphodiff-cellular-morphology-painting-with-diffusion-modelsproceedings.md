@@ -1,7 +1,7 @@
 ---
-title: "MorphoDiff: Cellular Morphology Painting with Diffusion Models.Proceedings of The"
-authors: ["Navidi Z", "Ma J", "Miglietta EA", "Liu L", "Carpenter AE", "Cimini BA", "Haibe-Kains B**", "Wang B.**"]
-journal: "Thirteenth International Conference on Learning Representations"
+title: "MorphoDiff: Cellular Morphology Painting with Diffusion Models"
+authors: ["Navidi Z", "Ma J", "Miglietta EA", "Liu L", "Carpenter AE", "Cimini BA", "Haibe-Kains B**", "Wang B**"]
+journal: "Proceedings of the Thirteenth International Conference on Learning Representations"
 year: 2025
 doi: "10.1101/2024.12.19.629451"
 pmid: "39763991"

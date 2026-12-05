@@ -9,6 +9,6 @@ pdf: "https://carpenter-singh-lab.broadinstitute.org/files/anne/files/124_Rueden
 type: "research"
 highlight: false
 labAuthors: ["Carpenter AE"]
-meta: "Community page)"
+meta: "(Community page)"
 number: 124
 ---

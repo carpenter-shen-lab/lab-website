@@ -1,7 +1,7 @@
 ---
-title: "Learning Molecular Representation in a Cell. Proceedings of The"
+title: "Learning Molecular Representation in a Cell"
 authors: ["Liu G", "Seal S", "Arevalo J", "Liang Z", "Carpenter AE", "Jiang M", "Singh S"]
-journal: "Thirteenth International Conference on Learning Representations"
+journal: "Proceedings of the Thirteenth International Conference on Learning Representations"
 year: 2025
 doi: "10.48550/arXiv.2406.12056"
 pmid: "38947938"
