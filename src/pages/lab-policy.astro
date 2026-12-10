@@ -161,12 +161,18 @@ import PageLayout from '../layouts/PageLayout.astro';
   }
 
   .subtitle {
-    max-width: 54rem;
+    max-width: none;
     margin: 1.5rem auto 0;
     color: var(--text-secondary);
-    font-size: clamp(1.05rem, 1.25vw, 1.2rem);
+    font-size: clamp(0.98rem, 1.15vw, 1.12rem);
     line-height: 1.6;
     text-align: center;
+  }
+
+  @media (min-width: 1024px) {
+    .subtitle {
+      white-space: nowrap;
+    }
   }
 
   .policy-body {
