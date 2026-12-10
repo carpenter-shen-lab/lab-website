@@ -1,6 +1,6 @@
 --- 
 
-name: "Jiri Reinis” 
+name: "Jiri Reinis" 
 role: "postdoc" 
 title: "Carpenter-Shen Lab" 
 photo: "Jiri_Reinis.jpg" 
