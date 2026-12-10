@@ -24,10 +24,11 @@ const year = new Date().getFullYear();
         <h2 class="mono-label footer-heading mb-4">Navigate</h2>
         <ul class="space-y-2">
           {[
-            { label: 'Research', href: withBase('/#research') },
-            { label: 'People',   href: withBase('/people/') },
-            { label: 'Papers',   href: withBase('/papers/') },
-            { label: 'News',     href: withBase('/news/') },
+            { label: 'Research',   href: withBase('/#research') },
+            { label: 'People',     href: withBase('/people/') },
+            { label: 'Papers',     href: withBase('/papers/') },
+            { label: 'News',       href: withBase('/news/') },
+            { label: 'Lab Policy', href: withBase('/lab-policy/') },
           ].map(link => (
             <li>
               <a href={link.href}

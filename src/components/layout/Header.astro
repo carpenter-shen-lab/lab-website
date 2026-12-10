@@ -9,6 +9,9 @@ const navLinks = [
   { label: 'Papers',      href: withBase('/papers/') },
   { label: 'News',        href: withBase('/news/') },
 ];
+const aboutLinks = [
+  { label: 'Lab Policy and Culture', href: withBase('/lab-policy/') },
+];
 const purdueUrl = 'https://www.purdue.edu/';
 
 // brandAsH1: render the "Carpenter-Shen Lab" wordmark as the page <h1> (set on
@@ -40,9 +43,9 @@ const BrandTag = brandAsH1 ? 'h1' : 'span';
       </div>
 
       <!-- Desktop Navigation — all items vertically centered.
-           Shows at xl (1280px), not lg (1024px): the enlarged nav links + CTA
-           plus the brand need ~1131px to fit the row without the two clusters
-           overlapping, so the hamburger covers everything below xl. -->
+           Shows at xl (1280px), not lg (1024px): with ABOUT added and the CTA
+           shortened to "Join Us", the nav row fits comfortably without
+           overlapping the brand cluster; the hamburger covers below xl. -->
       <nav class="hidden xl:flex items-center gap-0" aria-label="Main navigation">
         {navLinks.map(link => (
           <a href={link.href} class="nav-link">
@@ -50,12 +53,36 @@ const BrandTag = brandAsH1 ? 'h1' : 'span';
           </a>
         ))}
 
-        <!-- Join the Lab — rectangular CTA, vertically centered -->
+        <!-- About dropdown -->
+        <div class="nav-dropdown" data-nav-dropdown>
+          <button
+            type="button"
+            id="about-menu-btn"
+            class="nav-link nav-dropdown-trigger"
+            aria-expanded="false"
+            aria-haspopup="true"
+            aria-controls="about-dropdown-menu"
+          >
+            <span>About</span>
+            <svg class="dropdown-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+            </svg>
+          </button>
+          <div id="about-dropdown-menu" class="nav-dropdown-menu" role="menu" aria-labelledby="about-menu-btn">
+            {aboutLinks.map(item => (
+              <a href={item.href} class="nav-dropdown-item" role="menuitem">
+                {item.label}
+              </a>
+            ))}
+          </div>
+        </div>
+
+        <!-- Join Us — rectangular CTA, vertically centered -->
         <a
           href={joinUrl}
           class="join-cta"
         >
-          Join the Lab
+          Join Us
         </a>
       </nav>
 
@@ -86,8 +113,14 @@ const BrandTag = brandAsH1 ? 'h1' : 'span';
       {navLinks.map(link => (
         <a href={link.href} class="nav-link-mobile">{link.label}</a>
       ))}
+      <div class="mobile-about-group">
+        <span class="nav-group-label-mobile">About</span>
+        {aboutLinks.map(item => (
+          <a href={item.href} class="nav-sublink-mobile">{item.label}</a>
+        ))}
+      </div>
       <a href={joinUrl} class="join-cta-mobile">
-        Join the Lab
+        Join Us
       </a>
     </div>
   </div>
@@ -162,10 +195,10 @@ const BrandTag = brandAsH1 ? 'h1' : 'span';
   .nav-link {
     display: inline-flex;
     align-items: center;
-    padding: 0.4rem 0.7rem;
+    padding: 0.4rem 0.62rem;
     font-family: var(--font-label);
-    font-weight: 600;                    /* less bold, still larger */
-    font-size: 1.25rem;
+    font-weight: 600;
+    font-size: 1.12rem;
     letter-spacing: 0.03em;
     text-transform: uppercase;
     color: var(--text-heading);
@@ -177,22 +210,96 @@ const BrandTag = brandAsH1 ? 'h1' : 'span';
     border-bottom-color: var(--purdue-rush);
   }
 
-  /* ─── Join the Lab — rectangular CTA, full bar height ─── */
+  /* ─── About dropdown ─── */
+  .nav-dropdown {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    height: 4rem;
+  }
+  .nav-dropdown-trigger {
+    gap: 0.25rem;
+    background: transparent;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    cursor: pointer;
+  }
+  .dropdown-chevron {
+    width: 1rem;
+    height: 1rem;
+    transition: transform 0.18s ease;
+  }
+  .nav-dropdown:hover .dropdown-chevron,
+  .nav-dropdown:focus-within .dropdown-chevron,
+  .nav-dropdown.is-open .dropdown-chevron {
+    transform: rotate(180deg);
+  }
+  .nav-dropdown:hover .nav-dropdown-trigger,
+  .nav-dropdown:focus-within .nav-dropdown-trigger,
+  .nav-dropdown.is-open .nav-dropdown-trigger {
+    color: var(--purdue-aged);
+    border-bottom-color: transparent;
+  }
+  .nav-dropdown-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 16.5rem;
+    padding: 0.45rem 0;
+    background: var(--bg-card);
+    border: 1px solid var(--border-strong);
+    border-top: 3px solid var(--purdue-rush);
+    border-radius: 0 0 6px 6px;
+    box-shadow: 0 12px 28px rgba(26, 26, 26, 0.12);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(4px);
+    transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
+    z-index: 60;
+  }
+  .nav-dropdown:hover .nav-dropdown-menu,
+  .nav-dropdown:focus-within .nav-dropdown-menu,
+  .nav-dropdown.is-open .nav-dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+  .nav-dropdown-item {
+    display: block;
+    padding: 0.7rem 1.15rem;
+    font-family: var(--font-label);
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--text-heading);
+    white-space: nowrap;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+  .nav-dropdown-item:hover,
+  .nav-dropdown-item:focus-visible {
+    background: var(--bg-page-alt);
+    color: var(--purdue-aged);
+  }
+
+  /* ─── Join Us — rectangular CTA, full bar height ─── */
   .join-cta {
     display: inline-flex;
     align-items: center;
     height: 4rem;                        /* matches the header's h-16 top bar */
-    margin-left: 1rem;
-    padding: 0 1.4rem;
+    margin-left: 0.85rem;
+    padding: 0 1.25rem;
     font-family: var(--font-label);
     font-weight: 700;
-    font-size: 1.3rem;
+    font-size: 1.15rem;
     letter-spacing: 0.04em;
     text-transform: uppercase;
     color: #1A1A1A;
     background: var(--purdue-rush);
     border: 0;
     border-radius: 0;
+    white-space: nowrap;
     transition: background 0.18s ease, color 0.18s ease;
   }
   .join-cta:hover {
@@ -217,6 +324,35 @@ const BrandTag = brandAsH1 ? 'h1' : 'span';
     background: rgba(207, 185, 145, 0.18);
     color: var(--purdue-aged);
   }
+  .mobile-about-group {
+    padding-top: 0.25rem;
+  }
+  .nav-group-label-mobile {
+    display: block;
+    font-family: var(--font-label);
+    font-weight: 700;
+    font-size: 1.15rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--purdue-aged);
+    padding: 0.6rem 0.5rem 0.25rem;
+  }
+  .nav-sublink-mobile {
+    display: block;
+    font-family: var(--font-label);
+    font-weight: 600;
+    font-size: 1.1rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--text-heading);
+    padding: 0.65rem 0.5rem 0.65rem 1.25rem;
+    border-radius: 0.5rem;
+    transition: background 0.2s ease;
+  }
+  .nav-sublink-mobile:hover {
+    background: rgba(207, 185, 145, 0.18);
+    color: var(--purdue-aged);
+  }
   .join-cta-mobile {
     display: inline-block;
     font-family: var(--font-label);
@@ -233,7 +369,7 @@ const BrandTag = brandAsH1 ? 'h1' : 'span';
 </style>
 
 <script>
-  function initMobileMenu() {
+  function initHeaderNavigation() {
     const btn = document.getElementById('mobile-menu-btn') as HTMLButtonElement | null;
     const menu = document.getElementById('mobile-menu');
     if (btn && menu && !btn.dataset.listenerAttached) {
@@ -254,8 +390,33 @@ const BrandTag = brandAsH1 ? 'h1' : 'span';
       btn.addEventListener('keydown', closeOnEscape);
       menu.addEventListener('keydown', closeOnEscape);
     }
+
+    const dropdown = document.querySelector<HTMLElement>('[data-nav-dropdown]');
+    const trigger = dropdown?.querySelector<HTMLButtonElement>('.nav-dropdown-trigger');
+    if (dropdown && trigger && !trigger.dataset.listenerAttached) {
+      trigger.dataset.listenerAttached = 'true';
+      const setOpen = (open: boolean) => {
+        dropdown.classList.toggle('is-open', open);
+        trigger.setAttribute('aria-expanded', String(open));
+      };
+      trigger.addEventListener('click', (event) => {
+        event.stopPropagation();
+        setOpen(!dropdown.classList.contains('is-open'));
+      });
+      dropdown.addEventListener('keydown', (event: KeyboardEvent) => {
+        if (event.key === 'Escape') {
+          setOpen(false);
+          trigger.focus();
+        }
+      });
+      document.addEventListener('click', (event) => {
+        if (!dropdown.contains(event.target as Node)) {
+          setOpen(false);
+        }
+      });
+    }
   }
 
-  initMobileMenu();
-  document.addEventListener('astro:after-swap', initMobileMenu);
+  initHeaderNavigation();
+  document.addEventListener('astro:after-swap', initHeaderNavigation);
 </script>
