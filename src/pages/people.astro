@@ -1,6 +1,7 @@
 ---
 import PageLayout from '../layouts/PageLayout.astro';
 import TeamCard from '../components/team/TeamCard.astro';
+import cellprofilerLogo from '../assets/images/icons/cellprofiler.png';
 import { getTeamGrouped } from '../lib/team';
 import { joinUrl } from '../lib/site';
 
@@ -42,6 +43,37 @@ const { leads, members } = await getTeamGrouped();
         <h2 class="sr-only">Lab Members</h2>
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 max-w-[88rem] mx-auto">
           {members.map(member => <TeamCard member={member} variant="member" />)}
+          <div class="card-base text-center group p-8 flex flex-col">
+            <div class="pb-6">
+              <img
+                src={cellprofilerLogo.src}
+                alt="CellProfiler logo representing group alumni"
+                width={cellprofilerLogo.width}
+                height={cellprofilerLogo.height}
+                class="w-32 h-32 rounded-full mx-auto mb-5 object-cover"
+                style="border: 3px solid var(--purdue-aged);"
+              />
+
+              <h3 class="text-xl font-semibold mb-2" style="color: var(--text-heading);">Group alumni</h3>
+
+              <span
+                class="inline-block text-sm font-semibold font-mono px-4 py-1.5 rounded-full mt-1 mb-2"
+                style="background: var(--bg-card); border: 1px solid var(--border-strong); color: var(--purdue-aged);"
+              >
+                Alumni
+              </span>
+
+              <p class="text-base leading-relaxed mt-4 text-center" style="color: var(--text-secondary);">
+                Check out where our alumni have gone on Dr. Carpenter's{' '}
+                <a
+                  href="https://broad.io/Carpenter_CV"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="alumni-link"
+                >CV</a>.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -92,5 +124,22 @@ const { leads, members } = await getTeamGrouped();
   .join-us-btn:hover {
     background: var(--purdue-field);
     transform: translateY(-1px);
+  }
+  .alumni-link {
+    color: var(--text-link);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--purdue-gold);
+    text-underline-offset: 0.2em;
+    transition: color 0.18s ease, text-decoration-color 0.18s ease;
+  }
+  .alumni-link:hover {
+    color: var(--text-primary);
+    text-decoration-color: var(--text-primary);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .alumni-link {
+      transition: none;
+    }
   }
 </style>
