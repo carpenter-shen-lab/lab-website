@@ -45,14 +45,18 @@ const { leads, members } = await getTeamGrouped();
           {members.map(member => <TeamCard member={member} variant="member" />)}
           <div class="card-base text-center group p-8 flex flex-col">
             <div class="pb-6">
-              <img
-                src={cellprofilerLogo.src}
-                alt="CellProfiler logo representing group alumni"
-                width={cellprofilerLogo.width}
-                height={cellprofilerLogo.height}
-                class="w-32 h-32 rounded-full mx-auto mb-5 object-cover"
+              <div
+                class="w-32 h-32 rounded-full mx-auto mb-5 overflow-hidden"
                 style="border: 3px solid var(--purdue-aged);"
-              />
+              >
+                <img
+                  src={cellprofilerLogo.src}
+                  alt="CellProfiler logo representing group alumni"
+                  width={cellprofilerLogo.width}
+                  height={cellprofilerLogo.height}
+                  class="w-full h-full object-cover scale-110"
+                />
+              </div>
 
               <h3 class="text-xl font-semibold mb-2" style="color: var(--text-heading);">Group alumni</h3>
 
@@ -70,6 +74,7 @@ const { leads, members } = await getTeamGrouped();
                   target="_blank"
                   rel="noopener noreferrer"
                   class="alumni-link"
+                  aria-label="Dr. Carpenter's CV"
                 >CV</a>.
               </p>
             </div>
