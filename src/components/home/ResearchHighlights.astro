@@ -86,9 +86,14 @@ function acronymParts(longName: string, acronym: string) {
           <span class="home-kicker">What We Do</span>
           <h2>Research</h2>
         </div>
-        <p class="research-lead">
-          At the Carpenter-Shen Lab at Purdue University, we develop advanced methods and software to make discoveries in cell images. The rich information can reveal the causes and cures for diseases, and the impact of chemicals on biological systems. We work across all disease areas, from cancer and psychiatric disease to rare disorders and infectious disease.
-        </p>
+        <div class="research-lead">
+          <p>
+            At the Carpenter-Shen Lab at Purdue University, we develop advanced methods and software to make discoveries in cell images. The rich information can reveal the causes and cures for diseases, and the impact of chemicals on biological systems. We work across all disease areas, from cancer and psychiatric disease to rare disorders and infectious disease.
+          </p>
+          <p>
+            A major focus is image-based profiling: we invented <a href="https://cellprofiler.org/" target="_blank" rel="noopener noreferrer">CellProfiler</a> and the <a href="https://pubmed.ncbi.nlm.nih.gov/39639168/" target="_blank" rel="noopener noreferrer">Cell Painting assay</a> and led most of the world’s open-access Cell Painting dataset projects. We are pioneering novel computational methods to identify patterns in morphology and omics profiles of cell populations resulting from illness or treatment with chemical or genetic perturbations.
+          </p>
+        </div>
       </header>
 
       <div class="video-grid">
@@ -355,6 +360,31 @@ function acronymParts(longName: string, acronym: string) {
     line-height: 1.72;
     text-align: justify;
     text-justify: inter-word;
+  }
+
+  .research-lead p {
+    margin: 0;
+    color: inherit;
+    font-family: inherit;
+    text-align: inherit;
+    text-justify: inherit;
+  }
+
+  .research-lead p + p {
+    margin-top: 1.15rem;
+  }
+
+  .research-lead a {
+    color: var(--text-link);
+    text-decoration: underline;
+    text-decoration-color: var(--purdue-gold);
+    text-underline-offset: 0.2em;
+    transition: color 0.18s ease, text-decoration-color 0.18s ease;
+  }
+
+  .research-lead a:hover {
+    color: var(--text-primary);
+    text-decoration-color: var(--text-primary);
   }
 
   .video-grid {
@@ -640,6 +670,7 @@ function acronymParts(longName: string, acronym: string) {
   }
 
   @media (prefers-reduced-motion: reduce) {
+    .research-lead a,
     .project-link,
     .project-link svg {
       transition: none;
