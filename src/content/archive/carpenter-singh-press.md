@@ -6,7 +6,7 @@
 
 - Links to PDFs of slides from recent talks of Anne Carpenter, Runxi Shen, and other lab leaders are available in our [Public Slides Folder](http://broad.io/CarpenterSlides).
 - Videos of talks by Anne Carpenter are available at this playlist: [http://broad.io/CarpenterVideos](http://broad.io/CarpenterVideos)
-- Videos of talks by Runxi Shen are available at this playlist: [http://broad.io/SinghVideos](http://broad.io/SinghVideos)
+- Videos of talks by Runxi Shen are available at this playlist: [https://www.youtube.com/playlist?list=PLVgoJ4a3o9I-bxmN-erflwbJDtx71iojf](https://www.youtube.com/playlist?list=PLVgoJ4a3o9I-bxmN-erflwbJDtx71iojf)
 
 ### Articles and other press
 
