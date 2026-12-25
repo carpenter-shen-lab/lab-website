@@ -43,6 +43,29 @@ function formatDate(date: Date): string {
 
       <!-- News list, held to the same column width as the People page grid -->
       <div class="mx-auto max-w-[88rem]">
+        <!-- Public videos of talks and PDF slides -->
+        <section
+          class="card-base p-8 sm:p-10 mb-12 prose-news prose-archive"
+          aria-labelledby="public-talks-heading"
+          style="color: var(--text-secondary);"
+        >
+          <h2 id="public-talks-heading">Public videos of talks and PDF slides</h2>
+          <ul>
+            <li>
+              Links to PDFs of slides from recent talks of Anne Carpenter, Runxi Shen, and other lab leaders are available in our{' '}
+              <a href="http://broad.io/CarpenterSlides" target="_blank" rel="noopener noreferrer">Public Slides Folder</a>.
+            </li>
+            <li>
+              Videos of talks by Anne Carpenter are available at this playlist:{' '}
+              <a href="http://broad.io/CarpenterVideos" target="_blank" rel="noopener noreferrer">Anne Carpenter videos</a>
+            </li>
+            <li>
+              Videos of talks by Runxi Shen are available at this playlist:{' '}
+              <a href="https://www.youtube.com/playlist?list=PLVgoJ4a3o9I-bxmN-erflwbJDtx71iojf" target="_blank" rel="noopener noreferrer">Runxi Shen videos</a>
+            </li>
+          </ul>
+        </section>
+
       {rendered.length === 0 ? (
         <p class="text-center text-lg" style="color: var(--text-secondary);">
           No news yet. Check back soon.
