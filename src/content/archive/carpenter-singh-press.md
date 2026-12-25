@@ -1,15 +1,5 @@
 ## Archive: Carpenter-Singh lab
 
-### Press from the Imaging Platform (Carpenter-Singh and Cimini labs)
-
-### Public videos of talks and PDF slides
-
-- Links to PDFs of slides from recent talks of Anne Carpenter, Runxi Shen, and other lab leaders are available in our [Public Slides Folder](http://broad.io/CarpenterSlides).
-- Videos of talks by Anne Carpenter are available at this playlist: [Anne Carpenter videos](http://broad.io/CarpenterVideos)
-- Videos of talks by Runxi Shen are available at this playlist: [Runxi Shen videos](https://www.youtube.com/playlist?list=PLVgoJ4a3o9I-bxmN-erflwbJDtx71iojf)
-
-### Articles and other press
-
 - 2025: Anne Carpenter is featured in the GEN article “Proteomic Technology From Nomic Flows to 1,000 Plex” discussing the growing role of proteomics and her work with Nomic on the OASIS Consortium and JUMP-Cell Painting Consortium. [[Article](https://www.genengnews.com/insights/proteomic-technology-from-nomic-flows-to-1000-plex/)]
 - 2025: Anne Carpenter contributes a guest commentary in the Northwest Indiana Times: "Indiana’s health and economy depend on U.S.-funded science" [[PDF](https://carpenter-singh-lab.broadinstitute.org/files/anne/files/hd-2-28-25.pdf)]
 - 2024: Shantanu Singh interviewed in the Stat News article "Q&A: AI is coming for lots of jobs. What about that of the cancer researcher?" [\[Link to article\]](https://www.statnews.com/2024/10/04/ai-cancer-researchers-shantanu-singh-broad-sam-altman/)
